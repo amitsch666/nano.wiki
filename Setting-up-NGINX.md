@@ -53,7 +53,7 @@ server {
 
 **9. Press `Esc` to exit edit mode**
 
-**10. Enter `:wq` To save and exit**
+**10. Enter `:wq` to save and exit**
 
 **11. Test NGINX config**
 
