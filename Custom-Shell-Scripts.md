@@ -56,7 +56,7 @@ Run as `$ cmongo`.
 #PM2 script
 function cdep(){
   clear
-  sed -i.bak "s/^\(CSS=\).*/CSS=$(date +%s | md5sum | cut -d' ' -f 1)/" ~/nano/.env
+  sed -i "s/^\(CSS=\).*/CSS=$(date +%s | md5sum | cut -d' ' -f 1)/" ~/$1/.env
   cd ~/$1
   yarn build
   pm2 start npm --name "$1" -- start
