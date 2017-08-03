@@ -4,23 +4,23 @@
 
 `$ sudo vim ~/.bashrc`
 
-**2. Press `i` To Enter Edit Mode**
+**2. Press `i` to enter edit mode**
 
-**3. Scroll Down to the Bottom**
+**3. Scroll down to the bottom**
 
-**4. Enter the Script**
+**4. Enter the script**
 
-**5. Press `Esc` to Exit Edit Mode**
+**5. Press `Esc` to exit edit mode**
 
-**5. Enter `:wq` To Save and Exit**
+**5. Enter `:wq` to save and exit**
 
-**6. Make the Command Shell Recognize the Script**
+**6. Make the command shell recognize the script**
 
 `$ source ~/.bashrc`
 ***
 ### Custom Scripts
 
-**1. Custom Git Script**
+**1. Custom git script**
 
 *(Series of steps to commit and push project changes to a remote git repo)*
 ```
@@ -35,7 +35,7 @@ function cgit(){
 ```
 Run as `$ cgit $1 "$2"`, where `$1` is name of the project folder and `$2` is commit message.
 
-**2. Custom Mongo Daemon Script**
+**2. Custom Mongo daemon script**
 
 *(Single-word command to fire up the MongoDB daemon)*
 ```
@@ -49,7 +49,7 @@ function cmongo(){
 
 Run as `$ cmongo`.
 
-**3. Custom Build-and-Deploy Script**
+**3. Custom build-and-deploy script**
 
 *(Series of steps to build the project and start a PM2 instance on it)*
 ```
