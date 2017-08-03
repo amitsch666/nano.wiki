@@ -55,6 +55,7 @@ Run as `$ cmongo`.
 ```
 #PM2 script
 function cdep(){
+  pm2 delete $1
   clear
   cd ~/$1
   node hashify
