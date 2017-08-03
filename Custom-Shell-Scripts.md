@@ -22,23 +22,24 @@
 
 **1. Custom Git Script**
 
+*(Series of steps to commit and push project changes to a remote git repo)*
 ```
 #Git script
 function cgit(){
   cd ~/$1
-  yarn build
   git add .
   git commit -m "$2"
   git push origin master
 }
 ```
-
 Run as `$ cgit $1 "$2"`, where `$1` is project folder name and `$2` is commit message.
 
 **2. Custom Mongo Daemon Script**
 
+*(Single-word command to fire up the MongoDB daemon)*
 ```
 #Mongo daemon script
+
 function cmongo(){
   sudo mongod --config /etc/mongod.conf
 }
@@ -48,6 +49,7 @@ Run as `$ cmongo`.
 
 **3. Custom Build-and-Deploy Script**
 
+*(Series of steps to build the project and start a PM2 instance on it)*
 ```
 #PM2 script
 function cdep(){
