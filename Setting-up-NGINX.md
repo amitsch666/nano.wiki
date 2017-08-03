@@ -20,7 +20,7 @@
 
 `$ sudo vi /etc/nginx/sites-available/default`
 
-**5. Press " I" To Enter Edit Mode**
+**5. Press `i` To Enter Edit Mode**
 
 **6. Enter Following Block to the Newly-created default File**
 ```
