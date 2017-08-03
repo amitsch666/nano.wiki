@@ -19,7 +19,7 @@
 ```
 server {
   listen 80;
-  server_name your_domain.com;
+  server_name **your_domain.com**;
   location / {
     proxy_pass http://private_ip_address:3000;
     proxy_hide_header X-Powered-By;
