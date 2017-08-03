@@ -32,7 +32,7 @@ function cgit(){
   git push origin master
 }
 ```
-Run as `$ cgit $1 "$2"`, where `$1` is project folder name and `$2` is commit message.
+Run as `$ cgit $1 "$2"`, where `$1` is name of the project folder and `$2` is commit message.
 
 **2. Custom Mongo Daemon Script**
 
@@ -59,4 +59,4 @@ function cdep(){
 }
 ```
 
-Run as `$ cdep $1`, where `$1` is the project folder name.
+Run as `$ cdep $1`, where `$1` is name of the project folder.
