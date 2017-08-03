@@ -16,21 +16,23 @@
 #### Press " I" To Enter Edit Mode
 
 #### Enter Following Block to the Newly-created default File
-`server {`
-  `listen 80;`
-  `server_name your_domain.com;`
-  `location / {`
-    `proxy_pass http://private_ip_address:3000;`
-    `proxy_hide_header X-Powered-By;`
-    `add_header X-Powered-By Nano-1.0.0;`
-    `charset UTF-8;`
-    `proxy_http_version 1.1;`
-    `proxy_set_header Upgrade $http_upgrade;`
-    `proxy_set_header Connection 'upgrade';`
-    `proxy_set_header Host $host;`
-    `proxy_cache_bypass $http_upgrade;`
-   `}`
-`}`
+```
+server {
+  listen 80;
+  server_name your_domain.com;
+  location / {
+    proxy_pass http://private_ip_address:3000;
+    proxy_hide_header X-Powered-By;
+    add_header X-Powered-By Nano-1.0.0;
+    charset UTF-8;
+    proxy_http_version 1.1;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection 'upgrade';
+    proxy_set_header Host $host;
+    proxy_cache_bypass $http_upgrade;
+   }
+}
+```
 
 #### Replace " your_domain.com" With AWS EC2 Domain Name
 
