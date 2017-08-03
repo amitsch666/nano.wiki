@@ -1,21 +1,21 @@
-## Install NGINX
+#### Install NGINX
 `$ sudo apt-get update && sudo apt-get upgrade -y`
 `$ sudo apt-get install nginx -y`
 
-## Check Status and Start NGINX
+#### Check Status and Start NGINX
 `$ sudo systemctl status nginx    # To check the status of nginx`
 `$ sudo systemctl start nginx     # To start nginx`
 
-## Make Sure NGINX Will Run on Reboot
+#### Make Sure NGINX Will Run on Reboot
 `$ sudo systemctl enable nginx`
 
-## Remove and Add default File to sites-available
+#### Remove and Add default File to sites-available
 `$ sudo rm /etc/nginx/sites-available/default`
 `$ sudo vi /etc/nginx/sites-available/default`
 
-## Press " I" To Enter Edit Mode
+#### Press " I" To Enter Edit Mode
 
-## Enter Following Block to the Newly-created default File
+#### Enter Following Block to the Newly-created default File
 `server {`
   `listen 80;`
   `server_name your_domain.com;`
@@ -32,16 +32,16 @@
    `}`
 `}`
 
-## Replace " your_domain.com" With AWS EC2 Domain Name
+#### Replace " your_domain.com" With AWS EC2 Domain Name
 
-## Replace " private_ip_address" With the Private IP of the EC2 Instance
+#### Replace " private_ip_address" With the Private IP of the EC2 Instance
 
-## Press Esc to Exit Edit Mode
+#### Press Esc to Exit Edit Mode
 
-## Enter ":wq" To Save and Exit
+#### Enter ":wq" To Save and Exit
 
-## Test NGINX Config
+#### Test NGINX Config
 `$ sudo nginx -t`
 
-## Reload NGINX If Everything OK
+#### Reload NGINX If Everything OK
 `sudo /etc/init.d/nginx reload`
