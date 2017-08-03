@@ -1,16 +1,23 @@
 1. Install NGINX
+
 `$ sudo apt-get update && sudo apt-get upgrade -y`
+
 `$ sudo apt-get install nginx -y`
 
 2. Check Status and Start NGINX
+
 `$ sudo systemctl status nginx    # To check the status of nginx`
+
 `$ sudo systemctl start nginx     # To start nginx`
 
 3. Make Sure NGINX Will Run on Reboot
+
 `$ sudo systemctl enable nginx`
 
 4. Remove and Add default File to sites-available
+
 `$ sudo rm /etc/nginx/sites-available/default`
+
 `$ sudo vi /etc/nginx/sites-available/default`
 
 5. Press " I" To Enter Edit Mode
@@ -43,7 +50,9 @@ server {
 10. Enter ":wq" To Save and Exit
 
 11. Test NGINX Config
+
 `$ sudo nginx -t`
 
 12. Reload NGINX If Everything OK
+
 `sudo /etc/init.d/nginx reload`
