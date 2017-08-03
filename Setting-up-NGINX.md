@@ -20,7 +20,7 @@
 
 `$ sudo vi /etc/nginx/sites-available/default`
 
-**5. Press `i` To Enter Edit Mode**
+**5. Press `i` to enter edit mode**
 
 **6. Enter following block to the newly-created default file:**
 ```
@@ -47,7 +47,7 @@ server {
 }
 ```
 
-**7. Replace `your_domain.com` with AWS EC2 domain name**
+**7. Replace `your_domain.com` with the AWS EC2 domain name**
 
 **8. Replace `private_ip_address` with the private IP of the EC2 instance**
 
