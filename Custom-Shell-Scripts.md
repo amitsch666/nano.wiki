@@ -26,6 +26,7 @@
 ```
 #Git script
 function cgit(){
+  clear
   cd ~/$1
   git add .
   git commit -m "$2"
@@ -41,6 +42,7 @@ Run as `$ cgit $1 "$2"`, where `$1` is name of the project folder and `$2` is co
 #Mongo daemon script
 
 function cmongo(){
+  clear
   sudo mongod --config /etc/mongod.conf
 }
 ```
@@ -53,6 +55,8 @@ Run as `$ cmongo`.
 ```
 #PM2 script
 function cdep(){
+  clear
+  sed -i.bak "s/^\(CSS=\).*/CSS=$(date +%s | md5sum | cut -d' ' -f 1)/" ~/nano/.env
   cd ~/$1
   yarn build
   pm2 start npm --name "$1" -- start
