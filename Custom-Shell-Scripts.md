@@ -57,6 +57,7 @@ Run as `$ cmongo`.
 function cdep(){
   pm2 delete $1
   clear
+  redis-server --daemonize yes
   cd ~/$1
   node hashify
   yarn build
