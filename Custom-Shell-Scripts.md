@@ -92,10 +92,10 @@ Run as `$ devstart`.
 ```
 #stop Nano in dev mode
 function devstop(){
-  sudo /etc/init.d/redis-server stop
   pm2 delete all
   pm2 kill
   pm2 flush
+  sudo /etc/init.d/redis-server stop
   cd ~/nano
   clear
 }
