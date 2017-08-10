@@ -86,7 +86,7 @@ function devstart(){
 
 Run as `$ devstart`.
 
-**4. Custom stop script for Nano (dev mode)**
+**5. Custom stop script for Nano (dev mode)**
 
 *(Series of steps to stop the above script)*
 ```
