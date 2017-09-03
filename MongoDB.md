@@ -1,0 +1,2 @@
+### Mongo Client with MongoDB Atlas
+`mongo "mongodb://nanocluster-shard-00-00-grole.mongodb.net:27017,nanocluster-shard-00-01-grole.mongodb.net:27017,nanocluster-shard-00-02-grole.mongodb.net:27017/test?replicaSet=NanoCluster-shard-0" --authenticationDatabase admin --ssl --username <username> --password <password>`
